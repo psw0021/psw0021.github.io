@@ -17,7 +17,6 @@ main:
     code: "https://github.com/DongkiKim95/Principia"
     bibtex: ""
     image: "./assets/img/Principia.png"
-    notes: "ICLR 2027"
 
   - title: "Chain of Retrieval: Multi-Aspect Iterative Search Expansion and Post-Order Search Aggregation for Full Paper Retrieval"
     authors: "<strong>Sangwoo Park</strong>, Jinheon Baek, Soyeong Jeong, Sung Ju Hwang"
