@@ -7,7 +7,7 @@ main:
     code: "https://github.com/DongkiKim95/Principia"
     bibtex: ""
     image: "./assets/img/Principia.png"
-    
+
   - title: "Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay"
     authors: "Byeonghun Bang*, <strong>Sangwoo Park*</strong>, Jinheon Baek, Kangsan Kim, Youngwan Lee, Sung Ju Hwang"
     conference_short: "arxiv Preprint, 2026"
@@ -16,7 +16,6 @@ main:
     code: "https://github.com/BangProx/ReTRACE"
     bibtex: ""
     image: "./assets/img/ReTrace_resized.png"
-    notes: "Under Review at NAACL 2027"
 
   - title: "Chain of Retrieval: Multi-Aspect Iterative Search Expansion and Post-Order Search Aggregation for Full Paper Retrieval"
     authors: "<strong>Sangwoo Park</strong>, Jinheon Baek, Soyeong Jeong, Sung Ju Hwang"
@@ -26,4 +25,3 @@ main:
     code: "https://github.com/psw0021/Chain-of-Retrieval-Official"
     bibtex: ""
     image: "./assets/img/chain-of-retrieval_resized.png"
-    notes: "Under Review at NAACL 2027"
